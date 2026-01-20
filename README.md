@@ -2,7 +2,6 @@
 
 [![Profile views](https://komarev.com/ghpvc/?username=Lucius-40&color=blue)](https://github.com/Lucius-40)
 
-A concise, industry-standard GitHub profile README template — ready to personalize. Replace placeholders (inside < >) with your details.
 
 ---
 
