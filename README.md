@@ -2,11 +2,10 @@
 
 [![Profile views](https://komarev.com/ghpvc/?username=Lucius-40&color=blue)](https://github.com/Lucius-40)
 
-
 ---
 
 ## About Me
-I'm Tanjinul Islam, a student who loves building reliable, scalable systems and training AI models. I mainly focus on machine learning, deep learning, DBMS, backend,and front-end.
+I'm Tanjinul Islam, a student who loves building reliable, scalable systems and training AI models. I mainly focus on machine learning, deep learning, DBMS, backend, and front end.
 
 - 🔭 I’m currently working on: Pawpal, a pet healthcare site
 - 🌱 I’m learning: DBMS, transformer architecture
@@ -27,10 +26,10 @@ I'm Tanjinul Islam, a student who loves building reliable, scalable systems and 
 
 ## Skills
 ### Languages
-- c++, java, javascript, python
+- C++, Java, JavaScript, Python
 
 ### Frameworks & Libraries
-- Node.js, Express, React, Pytorch
+- Node.js, Express, React, PyTorch
 
 
 ### Tools
@@ -41,9 +40,17 @@ I'm Tanjinul Islam, a student who loves building reliable, scalable systems and 
 ## Highlights & Projects
 Here are a few projects I'm proud of:
 
-- [PawPal](https://github.com/Pritom2357/Paw-Protector) —This is a pet healthcare app I collaborated on. This uses AI models to give accurate diagnostics on pets.
-- [Fine-Tuned Whisper](https://github.com/Lucius-40/Whisper_Finetuned) — This repo has the entries from when we took part in a Kaggle competition to transcribe the regional Bangladeshi dialects.
-- [Online Shop](https://github.com/Lucius-40/JavaFX_Project) — This is an online shop site I made as a project for OOP and networking course, mainly to learn the uses of web-sockets for instant communication.
+- [PawPal](https://github.com/Pritom2357/Paw-Protector) — This is a pet healthcare app on which I collaborated. This uses AI models to give accurate diagnostics on pets.
+- [Fine Tuned Whisper](https://github.com/Lucius-40/Whisper_Finetuned) — This repo has the entries from when we took part in a Kaggle competition to transcribe regional Bangladeshi dialects.
+- [Online Shop](https://github.com/Lucius-40/JavaFX_Project) — This is an online shop site I made as a project for my OOP and networking course, mainly to learn the use of WebSockets for instant communication.
+
+- [Bounce Classic](https://github.com/Lucius-40/Bounce-Classic) — This is my very first project. Here I made a 2D bounce ball game with the iGraphics library (an OpenGL wrapper).
+
+- [Reception Treasure Hunt](https://github.com/Lucius-40/Treasure_Hunt_reception24) — This is a simple project that my friends Pritom, Raisa, Epshita, and I created together. I have a soft spot for it because this was the first time real people actually used a site I helped build. This app was made for the treasure hunt at the BUET CSE reception for batch 24.
+
+- [ML algorithms](https://github.com/Lucius-40/ML-projects) — This repository contains all the basic ML algorithms and simple datasets I explored to learn the basics of ML.
+
+- [Computer Vision](https://github.com/Lucius-40/Computer-Vision-Projects) — I explored the MNIST handwritten dataset and CIFAR-10 dataset for image classification here, which later enabled me to train the skin disease detector model for PawPal.
 
 
 
@@ -59,9 +66,9 @@ Here are a few projects I'm proud of:
 ---
 
 ## Contact
-- Email: <tanjinulislam16@gmail.com>
+- Email: tanjinulislam16@gmail.com
 - LinkedIn: [Tanjinul Islam](https://www.linkedin.com/in/tanjinul-islam-9ba74a359/)
-- Website: https://<your-website>--coming soon
+- Website: Coming soon
 
 
 ---
